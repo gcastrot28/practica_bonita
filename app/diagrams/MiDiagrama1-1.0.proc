@@ -8,7 +8,7 @@
           <dynamicDescription xmi:type="expression:Expression" xmi:id="_gtdqdQ3FEfGSX_DfkkpBYQ" name="" content="" returnTypeFixed="true"/>
           <stepSummary xmi:type="expression:Expression" xmi:id="_gtdqdg3FEfGSX_DfkkpBYQ" name="" content="" returnTypeFixed="true"/>
         </elements>
-        <elements xmi:type="process:Task" xmi:id="_gtdqdw3FEfGSX_DfkkpBYQ" name="Tarea1" incoming="_gtdqiA3FEfGSX_DfkkpBYQ" overrideActorsOfTheLane="false">
+        <elements xmi:type="process:Task" xmi:id="_gtdqdw3FEfGSX_DfkkpBYQ" name="Proceso" incoming="_gtdqiA3FEfGSX_DfkkpBYQ" overrideActorsOfTheLane="false">
           <dynamicLabel xmi:type="expression:Expression" xmi:id="_gtdqeA3FEfGSX_DfkkpBYQ" name="" content="" returnTypeFixed="true"/>
           <dynamicDescription xmi:type="expression:Expression" xmi:id="_gtdqeQ3FEfGSX_DfkkpBYQ" name="" content="" returnTypeFixed="true"/>
           <stepSummary xmi:type="expression:Expression" xmi:id="_gtdqeg3FEfGSX_DfkkpBYQ" name="" content="" returnTypeFixed="true"/>
@@ -22,6 +22,16 @@
           </formMapping>
           <contract xmi:type="process:Contract" xmi:id="_gtdqgg3FEfGSX_DfkkpBYQ"/>
           <expectedDuration xmi:type="expression:Expression" xmi:id="_gtdqgw3FEfGSX_DfkkpBYQ" name="" content="" returnType="java.lang.Long" returnTypeFixed="true"/>
+        </elements>
+        <elements xmi:type="process:Activity" xmi:id="_b-NMYA3NEfGZosHb2ldwbw" name="Tarea1">
+          <dynamicLabel xmi:type="expression:Expression" xmi:id="_b-Sr8Q3NEfGZosHb2ldwbw" name="" content="" returnTypeFixed="true"/>
+          <dynamicDescription xmi:type="expression:Expression" xmi:id="_b-Sr8A3NEfGZosHb2ldwbw" name="" content="" returnTypeFixed="true"/>
+          <stepSummary xmi:type="expression:Expression" xmi:id="_b-TTAA3NEfGZosHb2ldwbw" name="" content="" returnTypeFixed="true"/>
+          <loopCondition xmi:type="expression:Expression" xmi:id="_b-TTAQ3NEfGZosHb2ldwbw" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
+          <loopMaximum xmi:type="expression:Expression" xmi:id="_b-TTAg3NEfGZosHb2ldwbw" name="" content="" returnType="java.lang.Integer" returnTypeFixed="true"/>
+          <cardinalityExpression xmi:type="expression:Expression" xmi:id="_b-TTAw3NEfGZosHb2ldwbw" name="" content="" returnType="java.lang.Integer" returnTypeFixed="true"/>
+          <iteratorExpression xmi:type="expression:Expression" xmi:id="_b-TTBQ3NEfGZosHb2ldwbw" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
+          <completionCondition xmi:type="expression:Expression" xmi:id="_b-TTBA3NEfGZosHb2ldwbw" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
         </elements>
       </elements>
       <formMapping xmi:type="process:FormMapping" xmi:id="_gtdqhA3FEfGSX_DfkkpBYQ">
@@ -83,6 +93,10 @@
                 <layoutConstraint xmi:type="notation:Location" xmi:id="_gtdqsQ3FEfGSX_DfkkpBYQ" y="5"/>
               </children>
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_gtdqsg3FEfGSX_DfkkpBYQ" x="60" y="68"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="_b-WWUA3NEfGZosHb2ldwbw" type="3006" element="_b-NMYA3NEfGZosHb2ldwbw" fontName="Segoe UI" fillColor="14334392" lineColor="10710316">
+              <children xmi:type="notation:DecorationNode" xmi:id="_b-W9YA3NEfGZosHb2ldwbw" type="5006"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_b-WWUQ3NEfGZosHb2ldwbw" x="457" y="106"/>
             </children>
           </children>
           <styles xmi:type="notation:DescriptionStyle" xmi:id="_gtdqsw3FEfGSX_DfkkpBYQ"/>
